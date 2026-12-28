@@ -18,6 +18,7 @@
 | [0051-n-queens](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0051-n-queens) |
 | [0066-plus-one](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0066-plus-one) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0084-largest-rectangle-in-histogram) |
+| [0088-merge-sorted-array](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0136-single-number) |
@@ -83,6 +84,7 @@
 | [0015-3sum](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0018-4sum) |
+| [0088-merge-sorted-array](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0088-merge-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -124,6 +126,7 @@
 | [0027-remove-element](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0142-linked-list-cycle-ii) |
 | [0633-sum-of-square-numbers](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0633-sum-of-square-numbers) |
