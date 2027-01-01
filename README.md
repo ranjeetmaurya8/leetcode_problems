@@ -255,6 +255,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0367-valid-perfect-square) |
 | [0633-sum-of-square-numbers](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0633-sum-of-square-numbers) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -442,4 +443,8 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0051-n-queens) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ranjeetmaurya8/leetcode_problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
